@@ -1,0 +1,36 @@
+*
+    *{
+
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    color: black;
+}
+.cartao{
+    background-color: white;
+    border: 20px;
+    margin-bottom: 10px;
+    margin: 10px;
+    padding: 20px;
+    
+}
+#carro{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+strong{
+    color: yellow;
+}
+button{
+    color: black;
+    background-color: yellow;
+    border: 1px;;
+    padding: 10px;
+}
+#bicicleta{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
